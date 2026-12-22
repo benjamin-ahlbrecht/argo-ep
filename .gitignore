@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# -----------------------------------------------------------------------------
+# ARGO-EP project-specific
+# -----------------------------------------------------------------------------
+# Raw ARGO dataset (patient data). Never commit; see PHASE_NOTES/00_exploration.md.
+/data/
